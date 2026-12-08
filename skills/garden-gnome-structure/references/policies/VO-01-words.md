@@ -1,11 +1,7 @@
 policy_id: VO-01
 subject: document
 summary: The words name things and actions plainly, one name for each
-model_class: medium
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 clause: PROSE-1 plain register
 clause: PROSE-2 literal names
 clause: PROSE-3 one name for one thing

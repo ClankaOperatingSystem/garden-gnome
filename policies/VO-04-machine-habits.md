@@ -1,11 +1,7 @@
 policy_id: VO-04
 subject: document
 summary: The prose has none of the habits of machine-written prose
-model_class: medium
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 clause: PROSE-32 aphorism
 clause: PROSE-33 manufactured antithesis
 clause: PROSE-34 rhetorical triples

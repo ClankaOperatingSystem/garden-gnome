@@ -1,11 +1,7 @@
 policy_id: ST-02
 subject: canon
 summary: Each project has one outcome and is alive, and each responsibility has work
-model_class: large
 evidence: scope/canon
-quotable_name: document
-graded: yes
-quotes_code: no
 clause: STRUCT-1 one outcome to a project
 clause: STRUCT-8 a met outcome closes the project
 clause: STRUCT-9 a live project moves

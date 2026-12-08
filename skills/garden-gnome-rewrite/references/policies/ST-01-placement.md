@@ -1,11 +1,7 @@
 policy_id: ST-01
 subject: canon
 summary: Each task, fact and project is kept in one place, in the scope where it belongs
-model_class: large
 evidence: scope/canon
-quotable_name: document
-graded: yes
-quotes_code: no
 clause: STRUCT-2 one home for a task
 clause: STRUCT-3 one home for a fact or a rule
 clause: STRUCT-4 the smallest containing scope
