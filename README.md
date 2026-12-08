@@ -48,6 +48,9 @@ script can judge, and a garden's lint runs them.
 change in either, run `make`, which writes each skill's copy in its
 `references/`. The copies are committed, and `make check` fails when a
 copy differs from what `make` writes.
+Once per clone, `make hooks` points Git's hooks at `.githooks/`,
+whose `pre-commit` hook runs `make skills` and stages what it writes,
+so a commit carries the copies up to date.
 
 ## Checks
 
