@@ -1,11 +1,7 @@
 policy_id: VO-06
 subject: document
 summary: The prose has no em dashes
-model_class: none
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 implemented: check
 clause: PROSE-23 no em dashes

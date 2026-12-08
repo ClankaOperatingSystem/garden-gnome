@@ -1,11 +1,7 @@
 policy_id: VO-07
 subject: document
 summary: The prose reads as natural English that a person would say
-model_class: medium
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 clause: PROSE-39 natural English
 clause: PROSE-40 ordinary phrasing
 clause: PROSE-41 clear reference

@@ -1,11 +1,7 @@
 policy_id: VO-02
 subject: document
 summary: Each sentence is short, active and readable once
-model_class: medium
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 clause: PROSE-13 sentence length
 clause: PROSE-14 instruction length
 clause: PROSE-15 one instruction to a sentence

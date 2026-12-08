@@ -1,11 +1,7 @@
 policy_id: VO-03
 subject: document
 summary: Each page states the present in ordered paragraphs, and each task heading names an action
-model_class: medium
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 clause: PROSE-25 one topic to a paragraph
 clause: PROSE-26 lists and tables
 clause: PROSE-27 say it once

@@ -1,11 +1,7 @@
 policy_id: VO-05
 subject: document
 summary: The prose has no semicolons
-model_class: none
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 implemented: check
 clause: PROSE-22 no semicolons
